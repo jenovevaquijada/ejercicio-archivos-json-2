@@ -1,0 +1,43 @@
+[
+  {
+    "rut": "16782841-8",
+    "nombre": "Jenoveva Quijada Espinoza",
+    "cuentaRut": {
+      "saldo": 600000
+    },
+    "cuentasAhorro": [
+      {
+        "id": 1772307440115,
+        "alias": "Mascotas",
+        "saldo": 45000
+      }
+    ]
+  },
+  {
+    "rut": "5953599-4",
+    "nombre": "Aurora Cristina Quijada Muñoz",
+    "cuentaRut": {
+      "saldo": 300000
+    },
+    "cuentasAhorro": [
+      {
+        "id": 1772485767460,
+        "alias": "Hogar",
+        "saldo": 200000
+      },
+      {
+        "id": 1772485787639,
+        "alias": "APV",
+        "saldo": 500000
+      }
+    ]
+  },
+  {
+    "rut": "5312638-3",
+    "nombre": "Olga Lastenia Quijada Muñoz",
+    "cuentaRut": {
+      "saldo": 20000
+    },
+    "cuentasAhorro": []
+  }
+]

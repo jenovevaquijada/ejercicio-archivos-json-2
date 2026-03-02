@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejecutivo BancoEstado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏦 Panel de Gestión BancoEstado</h1>
+        <p><em>"Construyendo experiencias digitales desde la empatía y la creatividad"</em></p>
+    </header>
+    
+    <div id="mensaje-feedback" class="feedback-oculto"></div>
+
+    <main class="contenedor-principal">
+        
+        <section class="modulo">
+            <h2>➕ Gestión de Aperturas</h2>
+            
+            <div class="card">
+                <h3>Nuevo Cliente (RUT o Ahorro)</h3>
+                    <input type="text" id="rut" placeholder="RUT">
+                    <input type="text" id="nombre" placeholder="Nombre">
+                    <input type="number" id="saldo" placeholder="Saldo inicial $">
+                    <div style="margin-top:10px;">
+                    <button onclick="agregarCliente()" class="btn-success">Crear con RUT</button>
+                    <button onclick="crearClienteConAhorro()" class="btn-success" style="background-color: #0056b3;">Crear con Ahorro</button>
+            </div>
+</div>
+
+            <div class="card" style="border-top: 4px solid #007bff;">
+                <h3>Añadir Cuenta de Ahorro</h3>
+                <div class="input-group">
+                    <input type="text" id="rut-ahorro" placeholder="RUT del cliente">
+                    <input type="text" id="alias-ahorro" placeholder="Alias (ej: Ahorro Vivienda)">
+                    <input type="number" id="saldo-ahorro" placeholder="Saldo inicial $">
+                    <button onclick="agregarCuentaAhorro()" class="btn-success">Añadir Ahorro</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="modulo">
+            <h2>👥 Clientes Registrados</h2>
+            
+            <div class="filtros-container card">
+                <h4>🔎 Filtros de búsqueda</h4>
+                <div class="filtros">
+                    <button onclick="cargarClientes()" class="btn-info">Ver Todos</button>
+                    <button onclick="cargarClientesConRut()" class="btn-info">Ver solo con Cuenta RUT</button>
+                </div>
+            </div>
+
+            <div id="lista-clientes" class="lista">
+                </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
